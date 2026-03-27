@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complaint Status - NagarSeva</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light">
+
+  <nav class="navbar navbar-dark bg-primary shadow">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="dashboard.html">
+        <img src="resource/logo.png" width="35" class="me-2">
+        <strong>NagarSeva</strong>
+      </a>
+      <a href="dashboard.html" class="btn btn-light">
+        <i class="fa-solid fa-arrow-left me-2"></i>Back
+      </a>
+    </div>
+  </nav>
+
+  <section class="py-5">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="card border-0 shadow-lg p-4">
+            <div class="text-center mb-4">
+              <div class="auth-icon mb-3">
+                <i class="fa-solid fa-magnifying-glass-location"></i>
+              </div>
+              <h2 class="fw-bold">Complaint Status</h2>
+              <p class="text-muted mb-0">Track the current status of your complaint</p>
+            </div>
+
+```
+        <div class="row g-3">
+          <div class="col-md-6">
+            <div class="p-3 bg-light rounded">
+              <small class="text-muted">Complaint ID</small>
+              <h5 id="complaintId" class="mb-0">--</h5>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="p-3 bg-light rounded">
+              <small class="text-muted">Status</small>
+              <h5 class="mb-0">
+                <span id="complaintStatus" class="badge bg-warning">Pending</span>
+              </h5>
+            </div>
+          </div>
+
+          <div class="col-12">
+            <div class="p-3 bg-light rounded">
+              <small class="text-muted">Title</small>
+              <h5 id="complaintTitle" class="mb-0">Complaint title here</h5>
+            </div>
+          </div>
+
+          <div class="col-12">
+            <div class="p-3 bg-light rounded">
+              <small class="text-muted">Description</small>
+              <p id="complaintDescription" class="mb-0">Complaint description here</p>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="p-3 bg-light rounded">
+              <small class="text-muted">Location</small>
+              <h6 id="complaintLocation" class="mb-0">--</h6>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="p-3 bg-light rounded">
+              <small class="text-muted">Date</small>
+              <h6 id="complaintDate" class="mb-0">--</h6>
+            </div>
+          </div>
+        </div>
+
+        <hr class="my-4">
+
+        <h4 class="mb-3">Complaint Progress</h4>
+
+        <div class="d-flex flex-column gap-3">
+          <div class="d-flex align-items-center">
+            <div class="me-3 text-success"><i class="fa-solid fa-circle-check fa-lg"></i></div>
+            <div>
+              <strong>Complaint Submitted</strong><br>
+              <small class="text-muted">Your complaint has been registered successfully.</small>
+            </div>
+          </div>
+
+          <div class="d-flex align-items-center">
+            <div class="me-3 text-primary"><i class="fa-solid fa-building-circle-check fa-lg"></i></div>
+            <div>
+              <strong>Under Review</strong><br>
+              <small class="text-muted">Municipal team is reviewing your complaint.</small>
+            </div>
+          </div>
+
+          <div class="d-flex align-items-center">
+            <div class="me-3 text-warning"><i class="fa-solid fa-screwdriver-wrench fa-lg"></i></div>
+            <div>
+              <strong>Work in Progress</strong><br>
+              <small class="text-muted">The assigned department is resolving the issue.</small>
+            </div>
+          </div>
+
+          <div class="d-flex align-items-center">
+            <div class="me-3 text-secondary"><i class="fa-solid fa-flag-checkered fa-lg"></i></div>
+            <div>
+              <strong>Resolved</strong><br>
+              <small class="text-muted">Complaint marked as resolved after completion.</small>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+```
+
+  </section>
+
+  <!-- API connection -->
+
+  <script src="js/api.js"></script>
+
+  <!-- Complaint logic -->
+
+  <script src="js/complaint.js"></script>
+
+  <footer class="bg-dark text-white text-center p-3 mt-5">
+  <p class="mb-1">© 2026 NagarSeva | Smart Digital Municipal Complaint System</p>
+  <small>Built for smarter civic complaint management</small>
+</footer>
+
+</body>
+</html>

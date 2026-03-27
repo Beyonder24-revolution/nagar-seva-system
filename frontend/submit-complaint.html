@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Submit Complaint - NagarSeva</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light">
+
+  <nav class="navbar navbar-dark bg-primary shadow">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="dashboard.html">
+        <img src="resource/logo.png" width="35" class="me-2">
+        <strong>NagarSeva</strong>
+      </a>
+      <a href="dashboard.html" class="btn btn-light">
+        <i class="fa-solid fa-arrow-left me-2"></i>Back
+      </a>
+    </div>
+  </nav>
+
+  <section class="py-5">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="card border-0 shadow-lg p-4">
+            <div class="text-center mb-4">
+              <div class="auth-icon mb-3">
+                <i class="fa-solid fa-file-circle-plus"></i>
+              </div>
+              <h2 class="fw-bold">Submit a Complaint</h2>
+              <p class="text-muted mb-0">Report your civic issue quickly and easily</p>
+            </div>
+
+            <form id="complaintForm">
+              <div class="mb-3">
+                <label class="form-label">Complaint Title</label>
+                <input type="text" class="form-control" id="title" placeholder="Enter complaint title" required>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Category</label>
+                <select class="form-select" id="category" required>
+                  <option value="">Select Category</option>
+                  <option value="Road Damage">Road Damage</option>
+                  <option value="Garbage">Garbage</option>
+                  <option value="Street Light">Street Light</option>
+                  <option value="Water Supply">Water Supply</option>
+                </select>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Location</label>
+                <input type="text" class="form-control" id="location" placeholder="Enter issue location" required>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Description</label>
+                <textarea class="form-control" id="description" rows="5" placeholder="Describe the issue in detail" required></textarea>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Upload Complaint Image</label>
+                <input type="file" class="form-control" id="image">
+              </div>
+
+              <div class="d-grid">
+                <button type="submit" class="btn btn-primary py-2">
+                  <i class="fa-solid fa-paper-plane me-2"></i>Submit Complaint
+                </button>
+              </div>
+            </form>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="js/complaint.js"></script>
+
+  <footer class="bg-dark text-white text-center p-3 mt-5">
+  <p class="mb-1">© 2026 NagarSeva | Smart Digital Municipal Complaint System</p>
+  <small>Built for smarter civic complaint management</small>
+</footer>
+
+</body>
+</html>

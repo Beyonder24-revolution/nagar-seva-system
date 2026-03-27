@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Officer Dashboard - NagarSeva</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-light">
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-dark bg-primary shadow">
+<div class="container-fluid">
+
+<span class="navbar-brand d-flex align-items-center">
+<img src="resource/logo.png" width="30" class="me-2">
+<strong>NagarSeva Officer Panel</strong>
+</span>
+
+<button class="btn btn-light" onclick="logout()">
+<i class="fa-solid fa-right-from-bracket"></i> Logout
+</button>
+
+</div>
+</nav>
+
+<div class="container mt-4">
+
+<h2 class="fw-bold mb-4">Officer Dashboard</h2>
+
+<!-- Stats -->
+
+<div class="row g-4 mb-4">
+
+<div class="col-md-4">
+<div class="card text-center p-4 border-0 shadow-sm">
+<i class="fa-solid fa-folder-open fa-2x text-primary mb-2"></i>
+<h5>Total Assigned</h5>
+<h3 id="officerTotal">0</h3>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card text-center p-4 border-0 shadow-sm">
+<i class="fa-solid fa-spinner fa-2x text-warning mb-2"></i>
+<h5>Pending</h5>
+<h3 id="officerPending">0</h3>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card text-center p-4 border-0 shadow-sm">
+<i class="fa-solid fa-circle-check fa-2x text-success mb-2"></i>
+<h5>Resolved</h5>
+<h3 id="officerResolved">0</h3>
+</div>
+</div>
+
+</div>
+
+<!-- Complaints Table -->
+
+<div class="card border-0 shadow-sm">
+<div class="card-body">
+
+<h4 class="mb-3">Assigned Complaints</h4>
+
+<div class="table-responsive">
+
+<table class="table table-bordered table-hover">
+
+<thead class="table-dark">
+<tr>
+<th>ID</th>
+<th>Title</th>
+<th>Category</th>
+<th>Status</th>
+<th>Update Status</th>
+</tr>
+</thead>
+
+<tbody id="officerComplaintTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+</div>
+
+</div>
+
+<!-- API connection -->
+
+<script src="js/api.js"></script>
+
+<!-- Dashboard logic -->
+
+<script src="js/dashboard.js"></script>
+
+<footer class="bg-dark text-white text-center p-3 mt-5">
+<p class="mb-1">© 2026 NagarSeva | Smart Digital Municipal Complaint System</p>
+<small>Built for smarter civic complaint management</small>
+</footer>
+
+</body>
+</html>

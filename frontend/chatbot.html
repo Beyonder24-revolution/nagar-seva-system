@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Assistant - NagarSeva</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light">
+
+  <nav class="navbar navbar-dark bg-primary shadow">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="dashboard.html">
+        <img src="resource/logo.png" width="35" class="me-2">
+        <strong>NagarSeva AI Assistant</strong>
+      </a>
+      <a href="dashboard.html" class="btn btn-light">
+        <i class="fa-solid fa-arrow-left me-2"></i>Back
+      </a>
+    </div>
+  </nav>
+
+  <section class="py-5">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="card border-0 shadow-lg overflow-hidden">
+
+```
+        <div class="bg-primary text-white p-4 text-center">
+          <div class="auth-icon mb-3 bg-white text-primary">
+            <i class="fa-solid fa-robot"></i>
+          </div>
+          <h2 class="fw-bold mb-1">Municipal AI Assistant</h2>
+          <p class="mb-0">Ask about civic issues and get guidance instantly</p>
+        </div>
+
+        <div class="card-body p-0">
+          <div id="chatBox" class="p-4" style="height: 420px; overflow-y: auto; background: #f8f9fa;">
+            
+            <div class="d-flex mb-3">
+              <div class="bg-white shadow-sm rounded-4 p-3" style="max-width: 75%;">
+                <strong class="text-primary">AI Assistant</strong>
+                <p class="mb-0 mt-1">Hello! I am here to help you with municipal complaints. Describe your issue and I will guide you.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="border-top p-3 bg-white">
+            <div class="input-group">
+              <input type="text" id="chatInput" class="form-control" placeholder="Type your issue here...">
+              <button class="btn btn-primary" onclick="sendMessage()">
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </div>
+            <small class="text-muted d-block mt-2">
+              Example: “There is garbage near my house” or “Street light is not working”
+            </small>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+```
+
+  </section>
+
+  <!-- API connection -->
+
+  <script src="js/api.js"></script>
+
+  <!-- Chatbot logic -->
+
+  <script src="js/chatbot.js"></script>
+
+  <footer class="bg-dark text-white text-center p-3 mt-5">
+  <p class="mb-1">© 2026 NagarSeva | Smart Digital Municipal Complaint System</p>
+  <small>Built for smarter civic complaint management</small>
+</footer>
+
+</body>
+</html>
